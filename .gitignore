@@ -1,0 +1,10 @@
+# Compiled binaries
+foundation
+pointer
+classes
+
+# Debug symbol folders
+*.dSYM/
+
+# macOS
+.DS_Store
